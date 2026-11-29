@@ -1,0 +1,614 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2220 1370" width="2220" height="1370" font-family="'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <!-- Draw.io subtle dot/grid background -->
+    <pattern id="grid-minor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2E8F0" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="grid-major" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#grid-minor)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    </pattern>
+
+    <!-- Soft card drop shadow (draw.io style) -->
+    <filter id="shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="shadow-sm" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+
+    <!-- Gradients for Official AWS Service Icon Tiles -->
+    <linearGradient id="aws-navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#232F3E"/>
+      <stop offset="100%" stop-color="#161E2D"/>
+    </linearGradient>
+    <linearGradient id="aws-orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F78E04"/>
+      <stop offset="100%" stop-color="#D05C17"/>
+    </linearGradient>
+    <linearGradient id="aws-purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#945DF2"/>
+      <stop offset="100%" stop-color="#693CC5"/>
+    </linearGradient>
+    <linearGradient id="aws-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F54749"/>
+      <stop offset="100%" stop-color="#C7131F"/>
+    </linearGradient>
+    <linearGradient id="aws-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6CAE3E"/>
+      <stop offset="100%" stop-color="#3F8624"/>
+    </linearGradient>
+    <linearGradient id="aws-teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00B4B6"/>
+      <stop offset="100%" stop-color="#007E80"/>
+    </linearGradient>
+    <linearGradient id="docker-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2496ED"/>
+      <stop offset="100%" stop-color="#1369B4"/>
+    </linearGradient>
+    <linearGradient id="flutter-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#47C5FB"/>
+      <stop offset="100%" stop-color="#02569B"/>
+    </linearGradient>
+    <linearGradient id="tf-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#844FBA"/>
+      <stop offset="100%" stop-color="#5C4EE5"/>
+    </linearGradient>
+    <linearGradient id="gemini-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="55%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#D96570"/>
+    </linearGradient>
+    <linearGradient id="fastapi-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05998B"/>
+      <stop offset="100%" stop-color="#006E63"/>
+    </linearGradient>
+    <linearGradient id="mysql-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00758F"/>
+      <stop offset="100%" stop-color="#F29111"/>
+    </linearGradient>
+    <linearGradient id="caddy-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+
+    <!-- Arrow Markers -->
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16A34A"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-storage" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3F8624"/>
+    </marker>
+    <marker id="arrow-ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7E22CE"/>
+    </marker>
+  </defs>
+
+  <!-- ==================== CANVAS BACKGROUND ==================== -->
+  <rect x="0" y="0" width="2220" height="1370" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="2220" height="1370" fill="url(#grid-major)" opacity="0.7"/>
+  <rect x="12" y="12" width="2196" height="1346" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- ==================== TOP TITLE BANNER ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="26" width="2148" height="80" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M 46 26 L 50 26 L 50 106 L 46 106 Q 36 106 36 96 L 36 36 Q 36 26 46 26 Z" fill="#FF9900"/>
+    <!-- AWS Logo Tile in Title -->
+    <rect x="66" y="40" width="52" height="52" rx="8" fill="url(#aws-navy)"/>
+    <text x="92" y="66" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800" letter-spacing="0.5">AWS</text>
+    <path d="M 76 76 Q 92 85 108 76" fill="none" stroke="#FF9900" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 105 73 L 109 76 L 105 80" fill="none" stroke="#FF9900" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="134" y="60" fill="#0F172A" font-size="23" font-weight="800" letter-spacing="-0.3">Smart City AI Platform — Production AWS Cloud Deployment Architecture</text>
+    <text x="134" y="85" fill="#475569" font-size="13.5" font-weight="500">Infrastructure as Code (Terraform)  •  Amazon VPC &amp; EC2 (Ubuntu 24.04 LTS)  •  Docker Compose Production Stack (Caddy + FastAPI + MySQL 8.0)</text>
+
+    <!-- Right Metadata Badges -->
+    <rect x="1605" y="46" width="175" height="40" rx="8" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2"/>
+    <text x="1692" y="63" text-anchor="middle" fill="#9A3412" font-size="10.5" font-weight="700">AWS REGION</text>
+    <text x="1692" y="79" text-anchor="middle" fill="#C2410C" font-size="12.5" font-weight="800">eu-north-1 (Stockholm)</text>
+
+    <rect x="1794" y="46" width="176" height="40" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.2"/>
+    <text x="1882" y="63" text-anchor="middle" fill="#5B21B6" font-size="10.5" font-weight="700">STATIC ELASTIC IP</text>
+    <text x="1882" y="79" text-anchor="middle" fill="#6D28D9" font-size="12.5" font-weight="800" font-family="monospace">13.51.232.15</text>
+
+    <rect x="1984" y="46" width="178" height="40" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+    <text x="2073" y="63" text-anchor="middle" fill="#065F46" font-size="10.5" font-weight="700">ENVIRONMENT</text>
+    <text x="2073" y="79" text-anchor="middle" fill="#047857" font-size="12.5" font-weight="800">Production (Live)</text>
+  </g>
+
+  <!-- ==================== LEFT COLUMN: USERS, CLIENTS & IAC ==================== -->
+  <rect x="36" y="130" width="292" height="1090" rx="10" fill="#F1F5F9" fill-opacity="0.75" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="182" y="158" text-anchor="middle" fill="#334155" font-size="13" font-weight="800" letter-spacing="0.8">CLIENTS &amp; DEVOPS ACCESS</text>
+
+  <!-- 1. DevOps SSH Client (Top Left: y=185..335, center y=260) -->
+  <g filter="url(#shadow)">
+    <rect x="54" y="185" width="256" height="150" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.6"/>
+    <rect x="54" y="185" width="256" height="8" rx="4" fill="#F59E0B"/>
+    <rect x="72" y="210" width="48" height="48" rx="10" fill="#1E293B"/>
+    <path d="M 83 226 L 92 234 L 83 242" fill="none" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="96" y1="242" x2="108" y2="242" stroke="#F8FAFC" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="132" y="229" fill="#0F172A" font-size="15" font-weight="800">DevOps / SysAdmin</text>
+    <text x="132" y="248" fill="#64748B" font-size="12" font-weight="600">Secure SSH CLI Access</text>
+    <rect x="72" y="272" width="220" height="24" rx="5" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="182" y="288" text-anchor="middle" fill="#92400E" font-size="11" font-weight="700" font-family="monospace">ssh ubuntu@13.51.232.15</text>
+    <text x="182" y="317" text-anchor="middle" fill="#475569" font-size="11" font-weight="500">Ed25519 Private Key Authentication</text>
+  </g>
+
+  <!-- 2. Flutter Mobile App (Mid-Upper Left: y=375..555, center y=465) -->
+  <g filter="url(#shadow)">
+    <rect x="54" y="375" width="256" height="180" rx="10" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+    <rect x="54" y="375" width="256" height="8" rx="4" fill="#0284C7"/>
+    <rect x="72" y="400" width="48" height="48" rx="10" fill="url(#flutter-grad)"/>
+    <rect x="86" y="408" width="20" height="32" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <circle cx="96" cy="435" r="1.6" fill="#FFFFFF"/>
+    <text x="132" y="419" fill="#0F172A" font-size="15" font-weight="800">Flutter Mobile App</text>
+    <text x="132" y="438" fill="#0284C7" font-size="12" font-weight="700">Android / iOS Release APK</text>
+    <rect x="72" y="462" width="68" height="22" rx="11" fill="#E0F2FE"/>
+    <text x="106" y="477" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="700">Citizens</text>
+    <rect x="146" y="462" width="68" height="22" rx="11" fill="#DCFCE7"/>
+    <text x="180" y="477" text-anchor="middle" fill="#15803D" font-size="10.5" font-weight="700">Officers</text>
+    <rect x="220" y="462" width="72" height="22" rx="11" fill="#F3E8FF"/>
+    <text x="256" y="477" text-anchor="middle" fill="#6D28D9" font-size="10.5" font-weight="700">Admins</text>
+    <rect x="72" y="494" width="220" height="44" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="182" y="513" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Issue Reporting • IoT Dashboards</text>
+    <text x="182" y="529" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="500">REST JSON + JWT Bearer Auth</text>
+  </g>
+
+  <!-- 3. Web Browser / Admin Portal (Mid-Lower Left: y=590..750, center y=670) -->
+  <g filter="url(#shadow)">
+    <rect x="54" y="590" width="256" height="160" rx="10" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.6"/>
+    <rect x="54" y="590" width="256" height="8" rx="4" fill="#0EA5E9"/>
+    <rect x="72" y="614" width="48" height="48" rx="10" fill="#0369A1"/>
+    <rect x="80" y="623" width="32" height="28" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <line x1="80" y1="631" x2="112" y2="631" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="132" y="633" fill="#0F172A" font-size="15" font-weight="800">Web Clients &amp; Docs</text>
+    <text x="132" y="652" fill="#0369A1" font-size="12" font-weight="600">Browser / API Explorer</text>
+    <rect x="72" y="676" width="220" height="26" rx="5" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="182" y="693" text-anchor="middle" fill="#0369A1" font-size="11" font-weight="700" font-family="monospace">http://13.51.232.15/docs</text>
+    <text x="182" y="726" text-anchor="middle" fill="#475569" font-size="11" font-weight="500">Swagger UI • ReDoc • Health Probes</text>
+  </g>
+
+  <!-- 4. Terraform IaC Engine (Bottom Left: y=795..1005, center y=900) -->
+  <g filter="url(#shadow)">
+    <rect x="54" y="795" width="256" height="210" rx="10" fill="#FFFFFF" stroke="#A78BFA" stroke-width="1.8"/>
+    <rect x="54" y="795" width="256" height="8" rx="4" fill="#7C3AED"/>
+    <rect x="72" y="820" width="48" height="48" rx="10" fill="url(#tf-grad)"/>
+    <polygon points="84,830 94,836 94,847 84,841" fill="#FFFFFF"/>
+    <polygon points="97,838 107,844 107,855 97,849" fill="#FFFFFF"/>
+    <polygon points="97,825 107,831 107,841 97,835" fill="#E9D5FF"/>
+    <polygon points="84,845 94,851 94,862 84,856" fill="#DDD6FE"/>
+    <text x="132" y="839" fill="#0F172A" font-size="15" font-weight="800">Terraform IaC</text>
+    <text x="132" y="858" fill="#6D28D9" font-size="12" font-weight="700">Automated Provisioning</text>
+    <rect x="72" y="882" width="220" height="104" rx="6" fill="#FAF5FF" stroke="#E9D5FF"/>
+    <text x="84" y="902" fill="#5B21B6" font-size="11" font-weight="700">Provisioned AWS Resources:</text>
+    <text x="84" y="921" fill="#4C1D95" font-size="10.8" font-weight="500">• aws_instance (t3.small Ubuntu)</text>
+    <text x="84" y="938" fill="#4C1D95" font-size="10.8" font-weight="500">• aws_eip &amp; aws_security_group</text>
+    <text x="84" y="955" fill="#4C1D95" font-size="10.8" font-weight="500">• aws_key_pair &amp; random_password</text>
+    <text x="84" y="972" fill="#4C1D95" font-size="10.8" font-weight="500">• EC2 user_data Docker bootstrap</text>
+  </g>
+
+  <!-- ==================== CENTER: AWS CLOUD BOUNDARY ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="392" y="130" width="1420" height="1090" rx="10" fill="#FFFFFF" stroke="#232F3E" stroke-width="2.6"/>
+  </g>
+  <!-- Official AWS Cloud Corner Header Badge -->
+  <rect x="392" y="130" width="38" height="38" rx="4" fill="#232F3E"/>
+  <path d="M 401 153 C 398 153 396 150 397 147 C 398 144 401 143 403 144 C 405 140 411 139 415 142 C 418 141 422 143 422 147 C 425 148 425 153 421 153 Z" fill="none" stroke="#FF9900" stroke-width="2" stroke-linejoin="round"/>
+  <text x="442" y="155" fill="#232F3E" font-size="15" font-weight="800">AWS Cloud</text>
+
+  <!-- ==================== AWS REGION BOUNDARY ==================== -->
+  <rect x="418" y="178" width="1368" height="1018" rx="8" fill="#FAFCFF" stroke="#00A4A6" stroke-width="2" stroke-dasharray="8,5"/>
+  <!-- Region Badge -->
+  <rect x="418" y="178" width="32" height="32" rx="3" fill="url(#aws-teal)"/>
+  <circle cx="434" cy="191" r="5" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <line x1="434" y1="196" x2="434" y2="205" stroke="#FFFFFF" stroke-width="1.8"/>
+  <line x1="428" y1="205" x2="440" y2="205" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="460" y="199" fill="#007E80" font-size="13.5" font-weight="800">AWS Region: eu-north-1 (Europe — Stockholm)</text>
+
+  <!-- ==================== AMAZON VPC BOUNDARY ==================== -->
+  <rect x="444" y="222" width="1316" height="952" rx="8" fill="#FDFBFF" stroke="#8C4FFF" stroke-width="2.2"/>
+  <!-- VPC Badge -->
+  <rect x="444" y="222" width="34" height="34" rx="3" fill="url(#aws-purple)"/>
+  <path d="M 452 243 C 450 243 449 240 451 238 C 452 235 456 234 458 236 C 460 233 465 233 467 236 C 470 237 470 243 466 243 Z" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <rect x="458" y="239" width="6" height="6" rx="1" fill="#FFFFFF"/>
+  <text x="488" y="244" fill="#693CC5" font-size="14" font-weight="800">Amazon VPC (Default Virtual Private Cloud — Isolated Network)</text>
+
+  <!-- ==================== VPC EDGE SERVICES COLUMN (x=464..648, center x=556) ==================== -->
+
+  <!-- 1. AWS EC2 Key Pair (y=280..410, center y=345) -->
+  <g filter="url(#shadow-sm)">
+    <rect x="464" y="280" width="184" height="130" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.6"/>
+    <rect x="530" y="292" width="52" height="52" rx="8" fill="url(#aws-red)"/>
+    <circle cx="551" cy="314" r="7" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+    <path d="M 557 319 L 570 332 M 565 327 L 570 323 M 568 330 L 572 327" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="556" y="364" text-anchor="middle" fill="#991B1B" font-size="13" font-weight="800">AWS EC2 Key Pair</text>
+    <text x="556" y="381" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600" font-family="monospace">smartcity-ai-platform-key</text>
+    <text x="556" y="397" text-anchor="middle" fill="#DC2626" font-size="10.2" font-weight="700">SSH Ed25519 Public Key</text>
+  </g>
+
+  <!-- 2. AWS Internet Gateway (y=445..580, center y=512) -->
+  <g filter="url(#shadow-sm)">
+    <rect x="464" y="445" width="184" height="135" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.8"/>
+    <rect x="530" y="458" width="52" height="52" rx="8" fill="url(#aws-purple)"/>
+    <circle cx="556" cy="484" r="14" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <ellipse cx="556" cy="484" rx="7" ry="14" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <line x1="542" y1="484" x2="570" y2="484" stroke="#FFFFFF" stroke-width="1.8"/>
+    <text x="556" y="530" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="800">AWS Internet Gateway</text>
+    <text x="556" y="548" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">VPC Public Edge Router</text>
+    <text x="556" y="565" text-anchor="middle" fill="#7C3AED" font-size="10.2" font-weight="700">Bidirectional Internet Access</text>
+  </g>
+
+  <!-- 3. AWS Elastic IP (y=622..772, center y=697) -->
+  <g filter="url(#shadow-sm)">
+    <rect x="464" y="622" width="184" height="150" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.8"/>
+    <rect x="530" y="634" width="52" height="52" rx="8" fill="url(#aws-purple)"/>
+    <circle cx="546" cy="660" r="5" fill="#FFFFFF"/>
+    <path d="M 553 660 L 572 660 M 566 654 L 572 660 L 566 666" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="556" cy="660" r="17" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-dasharray="4,3"/>
+    <text x="556" y="706" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="800">AWS Elastic IP (EIP)</text>
+    <rect x="484" y="716" width="144" height="24" rx="5" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="556" y="732" text-anchor="middle" fill="#6D28D9" font-size="12" font-weight="800" font-family="monospace">13.51.232.15</text>
+    <text x="556" y="758" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">Static Public IPv4 Address</text>
+  </g>
+
+  <!-- 4. Terraform Secrets / Bootstrap Config (y=815..975, center y=895) -->
+  <g filter="url(#shadow-sm)">
+    <rect x="464" y="815" width="184" height="160" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.6"/>
+    <rect x="530" y="828" width="52" height="52" rx="8" fill="url(#aws-red)"/>
+    <rect x="544" y="848" width="24" height="18" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <path d="M 549 848 L 549 842 A 7 7 0 0 1 563 842 L 563 848" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <circle cx="556" cy="857" r="2.2" fill="#FFFFFF"/>
+    <text x="556" y="899" text-anchor="middle" fill="#991B1B" font-size="12.2" font-weight="800">Runtime Secrets (.env.prod)</text>
+    <text x="556" y="917" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">Generated via Terraform:</text>
+    <text x="556" y="934" text-anchor="middle" fill="#64748B" font-size="10.2" font-family="monospace">MYSQL_PASSWORD (24c)</text>
+    <text x="556" y="950" text-anchor="middle" fill="#64748B" font-size="10.2" font-family="monospace">JWT SECRET_KEY (48c)</text>
+    <text x="556" y="966" text-anchor="middle" fill="#64748B" font-size="10.2" font-family="monospace">AI_API_KEY &amp; AI_MODEL</text>
+  </g>
+
+  <!-- ==================== PUBLIC SUBNET BOUNDARY (x=700..1738) ==================== -->
+  <rect x="700" y="266" width="1038" height="884" rx="8" fill="#F6FBF2" stroke="#7AA116" stroke-width="2"/>
+  <!-- Public Subnet Badge -->
+  <rect x="700" y="266" width="32" height="32" rx="3" fill="url(#aws-green)"/>
+  <rect x="709" y="278" width="14" height="11" rx="2" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <path d="M 712 278 L 712 274 A 4 4 0 0 1 720 274" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="742" y="287" fill="#3F8624" font-size="13.5" font-weight="800">Public Subnet (Default Subnet • eu-north-1a • Auto-Assign Public IP)</text>
+
+  <!-- ==================== AWS SECURITY GROUP BOUNDARY (x=722..1714) ==================== -->
+  <rect x="722" y="312" width="992" height="816" rx="8" fill="#FFFFFF" stroke="#DD344C" stroke-width="2.2" stroke-dasharray="9,5"/>
+  <!-- Security Group Badge -->
+  <rect x="722" y="312" width="34" height="34" rx="3" fill="url(#aws-red)"/>
+  <path d="M 739 319 L 749 323 L 749 331 C 749 336 744 340 739 342 C 734 340 729 336 729 331 L 729 323 Z" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="766" y="334" fill="#C7131F" font-size="13.5" font-weight="800">AWS Security Group: smartcity-ai-platform-sg (Stateful Virtual Firewall)</text>
+
+  <!-- ==================== FIREWALL RULES PANEL (x=742..958) ==================== -->
+  <rect x="742" y="366" width="216" height="584" rx="8" fill="#FFFBFB" stroke="#FECACA" stroke-width="1.5"/>
+  <rect x="742" y="366" width="216" height="38" rx="7" fill="#FEE2E2"/>
+  <text x="850" y="390" text-anchor="middle" fill="#991B1B" font-size="12" font-weight="800">INGRESS / EGRESS RULES</text>
+
+  <!-- Rule 1: Port 22 SSH -->
+  <rect x="754" y="420" width="192" height="48" rx="6" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="762" y="432" width="46" height="24" rx="4" fill="#D97706"/>
+  <text x="785" y="448" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">ALLOW</text>
+  <text x="818" y="440" fill="#78350F" font-size="12" font-weight="800">TCP 22 (SSH)</text>
+  <text x="818" y="456" fill="#92400E" font-size="10.2" font-weight="600">Key-Pair Admin Access</text>
+
+  <!-- Rule 2: Port 80 HTTP -->
+  <rect x="754" y="524" width="192" height="48" rx="6" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.5"/>
+  <rect x="762" y="536" width="46" height="24" rx="4" fill="#16A34A"/>
+  <text x="785" y="552" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">ALLOW</text>
+  <text x="818" y="544" fill="#14532D" font-size="12" font-weight="800">TCP 80 (HTTP)</text>
+  <text x="818" y="560" fill="#15803D" font-size="10.2" font-weight="600">0.0.0.0/0 Public Web</text>
+
+  <!-- Rule 3: Port 443 HTTPS -->
+  <rect x="754" y="582" width="192" height="48" rx="6" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.5"/>
+  <rect x="762" y="594" width="46" height="24" rx="4" fill="#16A34A"/>
+  <text x="785" y="610" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">ALLOW</text>
+  <text x="818" y="602" fill="#14532D" font-size="12" font-weight="800">TCP 443 (HTTPS)</text>
+  <text x="818" y="618" fill="#15803D" font-size="10.2" font-weight="600">0.0.0.0/0 Auto-TLS</text>
+
+  <!-- Rule 4: Port 8000 FastAPI Direct -->
+  <rect x="754" y="701" width="192" height="48" rx="6" fill="#F0F9FF" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="762" y="713" width="46" height="24" rx="4" fill="#0284C7"/>
+  <text x="785" y="729" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">ALLOW</text>
+  <text x="818" y="721" fill="#0C4A6E" font-size="12" font-weight="800">TCP 8000 (API)</text>
+  <text x="818" y="737" fill="#0369A1" font-size="10.2" font-weight="600">Direct FastAPI Port</text>
+
+  <!-- Rule 5: Port 3306 MySQL Blocked -->
+  <rect x="754" y="850" width="192" height="48" rx="6" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.6"/>
+  <rect x="762" y="862" width="46" height="24" rx="4" fill="#DC2626"/>
+  <text x="785" y="878" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">DENY</text>
+  <text x="818" y="870" fill="#7F1D1D" font-size="12" font-weight="800">TCP 3306 (MySQL)</text>
+  <text x="818" y="886" fill="#B91C1C" font-size="10.2" font-weight="700">Blocked from Internet</text>
+
+  <!-- Egress Rule Summary -->
+  <rect x="754" y="910" width="192" height="28" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="850" y="928" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="700">Egress: All Outbound (0.0.0.0/0)</text>
+
+  <!-- ==================== AMAZON EC2 INSTANCE (x=996..1692, y=366..956) ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="996" y="366" width="696" height="590" rx="10" fill="#FFFDF9" stroke="#ED7100" stroke-width="2.6"/>
+  </g>
+  <!-- Official AWS EC2 Badge -->
+  <rect x="996" y="366" width="40" height="40" rx="4" fill="url(#aws-orange)"/>
+  <rect x="1006" y="376" width="20" height="20" rx="2" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="1010" y1="372" x2="1010" y2="376" stroke="#FFFFFF" stroke-width="1.8"/>
+  <line x1="1016" y1="372" x2="1016" y2="376" stroke="#FFFFFF" stroke-width="1.8"/>
+  <line x1="1022" y1="372" x2="1022" y2="376" stroke="#FFFFFF" stroke-width="1.8"/>
+  <line x1="1010" y1="396" x2="1010" y2="400" stroke="#FFFFFF" stroke-width="1.8"/>
+  <line x1="1016" y1="396" x2="1016" y2="400" stroke="#FFFFFF" stroke-width="1.8"/>
+  <line x1="1022" y1="396" x2="1022" y2="400" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="1048" y="388" fill="#9A3412" font-size="15" font-weight="800">Amazon EC2 Instance — smartcity-ai-platform-server</text>
+  <text x="1048" y="405" fill="#C2410C" font-size="11.5" font-weight="700">Instance Type: t3.small (2 vCPU • 2 GiB RAM)  •  AMI: Canonical Ubuntu 24.04 LTS (HVM)</text>
+
+  <!-- Host OS & Bootstrap Ribbon (y=424..464, center y=444) -->
+  <rect x="1018" y="424" width="652" height="40" rx="6" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+  <text x="1344" y="449" text-anchor="middle" fill="#9A3412" font-size="11.8" font-weight="700">Ubuntu Server 24.04 LTS Host OS   •   +2 GB Swapfile   •   Docker Engine &amp; Compose   •   /opt/smartcity</text>
+
+  <!-- ==================== DOCKER COMPOSE NETWORK (x=1018..1670, y=478..938) ==================== -->
+  <rect x="1018" y="478" width="652" height="460" rx="8" fill="#F0F7FF" stroke="#2496ED" stroke-width="2" stroke-dasharray="7,4"/>
+  <!-- Docker Icon Badge -->
+  <rect x="1018" y="478" width="32" height="32" rx="3" fill="url(#docker-blue)"/>
+  <rect x="1025" y="492" width="18" height="8" rx="3" fill="#FFFFFF"/>
+  <rect x="1027" y="487" width="4" height="4" fill="#FFFFFF"/>
+  <rect x="1032" y="487" width="4" height="4" fill="#FFFFFF"/>
+  <rect x="1037" y="487" width="4" height="4" fill="#FFFFFF"/>
+  <text x="1060" y="499" fill="#1D4ED8" font-size="13" font-weight="800">Docker Production Bridge Network (docker-compose.prod.yml)</text>
+
+  <!-- CONTAINER 1: CADDY REVERSE PROXY (x=1044..1644, y=524..628, center y=576) -->
+  <g filter="url(#shadow-sm)">
+    <rect x="1044" y="524" width="600" height="104" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+    <rect x="1060" y="544" width="60" height="60" rx="10" fill="url(#caddy-grad)"/>
+    <rect x="1078" y="572" width="24" height="18" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <path d="M 1083 572 L 1083 565 A 7 7 0 0 1 1097 565 L 1097 572" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <text x="1136" y="556" fill="#0F172A" font-size="15" font-weight="800">Caddy 2 Reverse Proxy</text>
+    <rect x="1316" y="541" width="132" height="20" rx="4" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="1382" y="555" text-anchor="middle" fill="#047857" font-size="10.5" font-weight="700" font-family="monospace">smartcity-caddy</text>
+    <text x="1136" y="578" fill="#334155" font-size="11.5" font-weight="600">Image: caddy:2-alpine  •  Edge Gateway, Gzip &amp; Auto-HTTPS</text>
+    <text x="1136" y="597" fill="#64748B" font-size="10.8" font-weight="500">Mounts Caddyfile, caddy_data &amp; caddy_config  •  restart: always</text>
+    <rect x="1524" y="550" width="104" height="50" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+    <text x="1576" y="571" text-anchor="middle" fill="#15803D" font-size="10.5" font-weight="800">PORTS</text>
+    <text x="1576" y="589" text-anchor="middle" fill="#166534" font-size="12" font-weight="800" font-family="monospace">80 / 443</text>
+  </g>
+
+  <!-- CONTAINER 2: FASTAPI BACKEND (x=1044..1644, y=672..780, center y=726) -->
+  <g filter="url(#shadow-sm)">
+    <rect x="1044" y="672" width="600" height="108" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <rect x="1060" y="694" width="60" height="60" rx="10" fill="url(#fastapi-grad)"/>
+    <polygon points="1094,705 1079,726 1090,726 1086,743 1101,722 1090,722" fill="#FFFFFF"/>
+    <text x="1136" y="705" fill="#0F172A" font-size="15" font-weight="800">FastAPI Application Server</text>
+    <rect x="1348" y="690" width="144" height="20" rx="4" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="1420" y="704" text-anchor="middle" fill="#0F766E" font-size="10.5" font-weight="700" font-family="monospace">smartcity-backend</text>
+    <text x="1136" y="727" fill="#334155" font-size="11.5" font-weight="600">Python ASGI (Uvicorn)  •  REST API (/api/v1)  •  JWT + RBAC</text>
+    <text x="1136" y="746" fill="#64748B" font-size="10.8" font-weight="500">SQLAlchemy ORM + Alembic  •  Depends on MySQL healthy</text>
+    <rect x="1524" y="700" width="104" height="50" rx="6" fill="#F0FDFA" stroke="#5EEAD4"/>
+    <text x="1576" y="721" text-anchor="middle" fill="#0F766E" font-size="10.5" font-weight="800">ASGI PORT</text>
+    <text x="1576" y="739" text-anchor="middle" fill="#115E59" font-size="12" font-weight="800" font-family="monospace">:8000</text>
+  </g>
+
+  <!-- CONTAINER 3: MYSQL 8.0 DATABASE (x=1044..1644, y=824..924, center y=874) -->
+  <g filter="url(#shadow-sm)">
+    <rect x="1044" y="824" width="600" height="100" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <rect x="1060" y="844" width="60" height="60" rx="10" fill="url(#mysql-grad)"/>
+    <ellipse cx="1090" cy="860" rx="15" ry="6" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <path d="M 1075 860 L 1075 886 C 1075 890 1105 890 1105 886 L 1105 860" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <path d="M 1075 873 C 1075 877 1105 877 1105 873" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+    <text x="1136" y="855" fill="#0F172A" font-size="15" font-weight="800">MySQL 8.0 Relational Database</text>
+    <rect x="1376" y="840" width="132" height="20" rx="4" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="1442" y="854" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="700" font-family="monospace">smartcity-mysql</text>
+    <text x="1136" y="877" fill="#334155" font-size="11.5" font-weight="600">DB: smartcity_db  •  Healthcheck: mysqladmin ping (5s)</text>
+    <text x="1136" y="896" fill="#DC2626" font-size="10.8" font-weight="700">Isolated Local Binding: 127.0.0.1:3306 (No Public Exposure)</text>
+    <rect x="1524" y="849" width="104" height="50" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="1576" y="870" text-anchor="middle" fill="#1E40AF" font-size="10.5" font-weight="800">INTERNAL</text>
+    <text x="1576" y="888" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="800" font-family="monospace">:3306</text>
+  </g>
+
+  <!-- ==================== AMAZON EBS PERSISTENT VOLUME (x=996..1692, y=996..1106) ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="996" y="996" width="696" height="110" rx="10" fill="#F7FEE7" stroke="#3F8624" stroke-width="2.4"/>
+    <!-- Official AWS EBS Storage Icon -->
+    <rect x="1018" y="1021" width="60" height="60" rx="10" fill="url(#aws-green)"/>
+    <rect x="1032" y="1034" width="32" height="34" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <line x1="1032" y1="1046" x2="1064" y2="1046" stroke="#FFFFFF" stroke-width="1.8"/>
+    <circle cx="1056" cy="1057" r="2.5" fill="#FFFFFF"/>
+    <text x="1096" y="1036" fill="#14532D" font-size="15.5" font-weight="800">Amazon EBS — Elastic Block Store (25 GB gp3 SSD)</text>
+    <text x="1096" y="1057" fill="#365314" font-size="12" font-weight="600">Persistent Root &amp; Docker Volume Storage  •  High-Performance General Purpose SSD</text>
+    <!-- Volume Pills -->
+    <rect x="1096" y="1068" width="256" height="24" rx="5" fill="#FFFFFF" stroke="#86EFAC"/>
+    <text x="1224" y="1084" text-anchor="middle" fill="#166534" font-size="11" font-weight="700" font-family="monospace">Vol: mysql_data (/var/lib/mysql)</text>
+    <rect x="1364" y="1068" width="308" height="24" rx="5" fill="#FFFFFF" stroke="#86EFAC"/>
+    <text x="1518" y="1084" text-anchor="middle" fill="#166534" font-size="11" font-weight="700" font-family="monospace">Vol: caddy_data &amp; caddy_config (TLS)</text>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: EXTERNAL SERVICES (x=1868..2184) ==================== -->
+  <rect x="1868" y="130" width="316" height="1090" rx="10" fill="#F1F5F9" fill-opacity="0.75" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="2026" y="158" text-anchor="middle" fill="#334155" font-size="13" font-weight="800" letter-spacing="0.8">EXTERNAL INTEGRATIONS</text>
+
+  <!-- 1. GitHub Source Repository -->
+  <g filter="url(#shadow)">
+    <rect x="1886" y="374" width="280" height="140" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6"/>
+    <rect x="1886" y="374" width="280" height="8" rx="4" fill="#1E293B"/>
+    <rect x="1904" y="398" width="48" height="48" rx="10" fill="#0F172A"/>
+    <circle cx="1920" cy="412" r="4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <circle cx="1920" cy="432" r="4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <circle cx="1936" cy="418" r="4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <path d="M 1920 416 L 1920 428 M 1936 422 C 1936 428 1920 424 1920 428" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <text x="1964" y="418" fill="#0F172A" font-size="15" font-weight="800">GitHub Repository</text>
+    <text x="1964" y="437" fill="#475569" font-size="11.5" font-weight="600">main Branch Source Sync</text>
+    <rect x="1904" y="458" width="244" height="24" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="2026" y="474" text-anchor="middle" fill="#1E293B" font-size="10.5" font-weight="700" font-family="monospace">smartcity-ai-platform.git</text>
+    <text x="2026" y="500" text-anchor="middle" fill="#64748B" font-size="10.8" font-weight="500">Cloned on EC2 Boot via user_data</text>
+  </g>
+
+  <!-- 2. Let's Encrypt CA -->
+  <g filter="url(#shadow)">
+    <rect x="1886" y="528" width="280" height="114" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="1.6"/>
+    <rect x="1886" y="528" width="280" height="8" rx="4" fill="#10B981"/>
+    <rect x="1904" y="550" width="46" height="46" rx="10" fill="#047857"/>
+    <path d="M 1919 573 L 1925 579 L 1936 566" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1962" y="569" fill="#0F172A" font-size="14.5" font-weight="800">Let's Encrypt ACME</text>
+    <text x="1962" y="588" fill="#047857" font-size="11.5" font-weight="700">Automated SSL/TLS Authority</text>
+    <text x="2026" y="622" text-anchor="middle" fill="#475569" font-size="11" font-weight="500">Zero-Config HTTPS Cert Renewal</text>
+  </g>
+
+  <!-- 3. Google Gemini AI API -->
+  <g filter="url(#shadow)">
+    <rect x="1886" y="658" width="280" height="162" rx="10" fill="#FFFFFF" stroke="#A855F7" stroke-width="1.8"/>
+    <rect x="1886" y="658" width="280" height="8" rx="4" fill="url(#gemini-grad)"/>
+    <rect x="1904" y="682" width="48" height="48" rx="10" fill="url(#gemini-grad)"/>
+    <path d="M 1928 692 Q 1928 706 1942 706 Q 1928 706 1928 720 Q 1928 706 1914 706 Q 1928 706 1928 692 Z" fill="#FFFFFF"/>
+    <text x="1964" y="701" fill="#0F172A" font-size="15" font-weight="800">Google Gemini API</text>
+    <text x="1964" y="720" fill="#7E22CE" font-size="12" font-weight="700">Cloud AI Engine</text>
+    <rect x="1904" y="742" width="244" height="62" rx="6" fill="#FAF5FF" stroke="#E9D5FF"/>
+    <text x="2026" y="761" text-anchor="middle" fill="#581C87" font-size="11" font-weight="700">• 24/7 AI City Citizen Assistant</text>
+    <text x="2026" y="778" text-anchor="middle" fill="#581C87" font-size="11" font-weight="700">• Automated Issue Severity Triage</text>
+    <text x="2026" y="795" text-anchor="middle" fill="#581C87" font-size="11" font-weight="700">• Smart Urban Resource Analytics</text>
+  </g>
+
+  <!-- 4. Infrastructure Quick Spec Card -->
+  <g filter="url(#shadow)">
+    <rect x="1886" y="855" width="280" height="335" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+    <rect x="1886" y="855" width="280" height="38" rx="8" fill="#1E293B"/>
+    <text x="2026" y="879" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800" letter-spacing="0.5">PRODUCTION STACK SUMMARY</text>
+
+    <text x="1904" y="918" fill="#64748B" font-size="10.5" font-weight="700">CLOUD PROVIDER &amp; REGION</text>
+    <text x="1904" y="936" fill="#0F172A" font-size="12" font-weight="700">AWS (eu-north-1 Stockholm)</text>
+    <line x1="1904" y1="948" x2="2148" y2="948" stroke="#E2E8F0"/>
+
+    <text x="1904" y="968" fill="#64748B" font-size="10.5" font-weight="700">COMPUTE &amp; MEMORY</text>
+    <text x="1904" y="986" fill="#0F172A" font-size="12" font-weight="700">EC2 t3.small + 2 GB Swapfile</text>
+    <line x1="1904" y1="998" x2="2148" y2="998" stroke="#E2E8F0"/>
+
+    <text x="1904" y="1018" fill="#64748B" font-size="10.5" font-weight="700">BLOCK STORAGE</text>
+    <text x="1904" y="1036" fill="#0F172A" font-size="12" font-weight="700">25 GB AWS EBS (gp3 SSD)</text>
+    <line x1="1904" y1="1048" x2="2148" y2="1048" stroke="#E2E8F0"/>
+
+    <text x="1904" y="1068" fill="#64748B" font-size="10.5" font-weight="700">CONTAINER SERVICES</text>
+    <text x="1904" y="1086" fill="#0F172A" font-size="12" font-weight="700">Caddy 2 • FastAPI • MySQL 8.0</text>
+    <line x1="1904" y1="1098" x2="2148" y2="1098" stroke="#E2E8F0"/>
+
+    <text x="1904" y="1118" fill="#64748B" font-size="10.5" font-weight="700">LIVE ENDPOINTS</text>
+    <text x="1904" y="1137" fill="#0284C7" font-size="11.2" font-weight="700" font-family="monospace">http://13.51.232.15</text>
+    <text x="1904" y="1155" fill="#0284C7" font-size="11.2" font-weight="700" font-family="monospace">http://13.51.232.15/docs</text>
+    <text x="1904" y="1173" fill="#047857" font-size="11" font-weight="700">Health Probe: /health (200 OK)</text>
+  </g>
+
+  <!-- ==================== ORTHOGONAL DRAW.IO CONNECTORS ==================== -->
+
+  <!-- 1. DevOps SSH -> KeyPair -> Rule 22 -> EC2 Host OS -->
+  <path d="M 310 260 L 356 260 Q 366 260 366 270 L 366 335 Q 366 345 376 345 L 460 345" fill="none" stroke="#D97706" stroke-width="2.4" stroke-dasharray="6,4" marker-end="url(#arrow-amber)"/>
+  <path d="M 648 345 L 664 345 Q 674 345 674 355 L 674 434 Q 674 444 684 444 L 750 444" fill="none" stroke="#D97706" stroke-width="2.4" marker-end="url(#arrow-amber)"/>
+  <line x1="946" y1="444" x2="992" y2="444" stroke="#D97706" stroke-width="2.6" marker-end="url(#arrow-amber)"/>
+
+  <!-- 2. Flutter Mobile App & Web Browser -> Internet Gateway -->
+  <path d="M 310 465 L 356 465 Q 366 465 366 475 L 366 492 Q 366 502 376 502 L 460 502" fill="none" stroke="#16A34A" stroke-width="2.6" marker-end="url(#arrow-green)"/>
+  <path d="M 310 670 L 356 670 Q 366 670 366 660 L 366 532 Q 366 522 376 522 L 460 522" fill="none" stroke="#0284C7" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+  <rect x="330" y="566" width="54" height="36" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="357" y="581" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="800">HTTP /</text>
+  <text x="357" y="594" text-anchor="middle" fill="#16A34A" font-size="9.5" font-weight="800">HTTPS</text>
+
+  <!-- 3. Internet Gateway -> AWS Elastic IP -->
+  <line x1="556" y1="580" x2="556" y2="618" stroke="#7C3AED" stroke-width="2.6" marker-end="url(#arrow-purple)"/>
+
+  <!-- 4. AWS Elastic IP -> Firewall Rules (clean channel x=664..686, clear of Public Subnet x=700) -->
+  <path d="M 648 678 L 658 678 Q 666 678 666 668 L 666 558 Q 666 548 676 548 L 750 548" fill="none" stroke="#16A34A" stroke-width="2.4" marker-end="url(#arrow-green)"/>
+  <path d="M 648 692 L 668 692 Q 676 692 676 682 L 676 616 Q 676 606 686 606 L 750 606" fill="none" stroke="#16A34A" stroke-width="2.4" marker-end="url(#arrow-green)"/>
+  <path d="M 648 710 L 676 710 Q 684 710 684 717 L 684 718 Q 684 725 692 725 L 750 725" fill="none" stroke="#0284C7" stroke-width="2.2" stroke-dasharray="5,4" marker-end="url(#arrow-blue)"/>
+
+  <!-- 5. Firewall Rules -> Containers -->
+  <line x1="946" y1="548" x2="1040" y2="548" stroke="#16A34A" stroke-width="2.6" marker-end="url(#arrow-green)"/>
+  <line x1="946" y1="606" x2="1040" y2="606" stroke="#16A34A" stroke-width="2.6" marker-end="url(#arrow-green)"/>
+  <line x1="946" y1="725" x2="1040" y2="725" stroke="#0284C7" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arrow-blue)"/>
+  <line x1="946" y1="874" x2="982" y2="874" stroke="#DC2626" stroke-width="2.4" stroke-dasharray="4,3"/>
+  <circle cx="984" cy="874" r="9" fill="#DC2626"/>
+  <path d="M 980 870 L 988 878 M 988 870 L 980 878" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- 6. Terraform IaC -> AWS Cloud & Secrets -->
+  <line x1="310" y1="895" x2="460" y2="895" stroke="#7C3AED" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arrow-purple)"/>
+  <rect x="332" y="868" width="52" height="20" rx="4" fill="#FAF5FF" stroke="#C4B5FD"/>
+  <text x="358" y="882" text-anchor="middle" fill="#6D28D9" font-size="9.5" font-weight="800">tf apply</text>
+
+  <!-- Secrets (.env.prod) -> FastAPI & MySQL -->
+  <path d="M 648 895 L 664 895 Q 674 895 674 905 L 674 962 Q 674 972 684 972 L 972 972 Q 982 972 982 962 L 982 755 Q 982 745 992 745 L 1040 745" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="4,4" marker-end="url(#arrow-red)"/>
+
+  <!-- 7. Internal Container-to-Container Connectors inside Docker -->
+  <line x1="1344" y1="628" x2="1344" y2="668" stroke="#0284C7" stroke-width="2.8" marker-end="url(#arrow-blue)"/>
+  <rect x="1228" y="637" width="232" height="22" rx="11" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.2"/>
+  <text x="1344" y="652" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="800" font-family="monospace">reverse_proxy http://backend:8000</text>
+
+  <line x1="1344" y1="780" x2="1344" y2="820" stroke="#0284C7" stroke-width="2.8" marker-end="url(#arrow-blue)"/>
+  <rect x="1234" y="789" width="220" height="22" rx="11" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="1344" y="804" text-anchor="middle" fill="#1D4ED8" font-size="10.5" font-weight="800" font-family="monospace">mysql+pymysql://mysql:3306</text>
+
+  <!-- 8. Containers -> Amazon EBS Persistent Storage -->
+  <line x1="1224" y1="924" x2="1224" y2="992" stroke="#3F8624" stroke-width="2.8" stroke-dasharray="6,3" marker-end="url(#arrow-storage)"/>
+  <rect x="1156" y="950" width="136" height="20" rx="10" fill="#ECFCCB" stroke="#84CC16"/>
+  <text x="1224" y="964" text-anchor="middle" fill="#365314" font-size="10" font-weight="800">Volume Persist I/O</text>
+
+  <line x1="1518" y1="956" x2="1518" y2="992" stroke="#3F8624" stroke-width="2.6" stroke-dasharray="6,3" marker-end="url(#arrow-storage)"/>
+
+  <!-- 9. External Service Connectors (Right Side) -->
+  <line x1="1886" y1="444" x2="1674" y2="444" stroke="#334155" stroke-width="2.4" stroke-dasharray="6,4" marker-end="url(#arrow-slate)"/>
+  <rect x="1728" y="420" width="108" height="20" rx="4" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text x="1782" y="434" text-anchor="middle" fill="#1E293B" font-size="10" font-weight="800" font-family="monospace">git clone main</text>
+
+  <line x1="1644" y1="585" x2="1882" y2="585" stroke="#16A34A" stroke-width="2.2" stroke-dasharray="5,4" marker-end="url(#arrow-green)"/>
+  <rect x="1726" y="561" width="112" height="20" rx="4" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="1782" y="575" text-anchor="middle" fill="#15803D" font-size="10" font-weight="800">ACME Auto-SSL</text>
+
+  <line x1="1644" y1="726" x2="1882" y2="726" stroke="#7E22CE" stroke-width="2.8" marker-end="url(#arrow-ai)"/>
+  <rect x="1716" y="701" width="132" height="20" rx="4" fill="#FAF5FF" stroke="#D8B4FE"/>
+  <text x="1782" y="715" text-anchor="middle" fill="#6B21A8" font-size="10" font-weight="800">HTTPS (AI_API_KEY)</text>
+
+  <!-- ==================== BOTTOM ARCHITECTURE LEGEND BAR ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="1244" width="2148" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="64" y="1272" fill="#0F172A" font-size="13" font-weight="800" letter-spacing="0.5">ARCHITECTURE LEGEND &amp; SERVICE COLOR KEY</text>
+
+    <rect x="64" y="1288" width="22" height="22" rx="4" fill="url(#aws-orange)"/>
+    <text x="94" y="1304" fill="#334155" font-size="12" font-weight="700">AWS Compute (EC2)</text>
+
+    <rect x="242" y="1288" width="22" height="22" rx="4" fill="url(#aws-purple)"/>
+    <text x="272" y="1304" fill="#334155" font-size="12" font-weight="700">AWS Networking (VPC / IGW / EIP)</text>
+
+    <rect x="506" y="1288" width="22" height="22" rx="4" fill="url(#aws-red)"/>
+    <text x="536" y="1304" fill="#334155" font-size="12" font-weight="700">AWS Security (SG / Key Pair)</text>
+
+    <rect x="742" y="1288" width="22" height="22" rx="4" fill="url(#aws-green)"/>
+    <text x="772" y="1304" fill="#334155" font-size="12" font-weight="700">AWS Storage &amp; Subnet (EBS gp3)</text>
+
+    <rect x="1002" y="1288" width="22" height="22" rx="4" fill="url(#docker-blue)"/>
+    <text x="1032" y="1304" fill="#334155" font-size="12" font-weight="700">Docker Compose Runtime</text>
+
+    <line x1="1216" y1="1262" x2="1216" y2="1322" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="1240" y="1272" fill="#0F172A" font-size="13" font-weight="800" letter-spacing="0.5">DATA &amp; CONTROL FLOWS</text>
+
+    <line x1="1240" y1="1299" x2="1284" y2="1299" stroke="#16A34A" stroke-width="3" marker-end="url(#arrow-green)"/>
+    <text x="1294" y="1304" fill="#334155" font-size="12" font-weight="700">Public HTTP/HTTPS</text>
+
+    <line x1="1438" y1="1299" x2="1482" y2="1299" stroke="#0284C7" stroke-width="3" marker-end="url(#arrow-blue)"/>
+    <text x="1492" y="1304" fill="#334155" font-size="12" font-weight="700">Internal Container Proxy / DB</text>
+
+    <line x1="1700" y1="1299" x2="1744" y2="1299" stroke="#7C3AED" stroke-width="2.6" stroke-dasharray="6,4" marker-end="url(#arrow-purple)"/>
+    <text x="1754" y="1304" fill="#334155" font-size="12" font-weight="700">Terraform / SSH / Git</text>
+
+    <line x1="1916" y1="1299" x2="1960" y2="1299" stroke="#3F8624" stroke-width="2.8" stroke-dasharray="6,3" marker-end="url(#arrow-storage)"/>
+    <text x="1970" y="1304" fill="#334155" font-size="12" font-weight="700">EBS Disk Persist</text>
+
+    <text x="2156" y="1272" text-anchor="end" fill="#64748B" font-size="11" font-weight="600">Smart City AI Platform • v1.0 Production</text>
+  </g>
+</svg>
