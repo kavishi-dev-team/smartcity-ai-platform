@@ -78,7 +78,25 @@ services:
       - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
       - grafana_data:/var/lib/grafana
 
+  jenkins:
+    build:
+      context: .
+      dockerfile: deployment/jenkins/Dockerfile
+    container_name: smartcity-jenkins
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+      - "50000:50000"
+    environment:
+      JENKINS_ADMIN_USER: ${JENKINS_ADMIN_USER:-admin}
+      JENKINS_ADMIN_PASSWORD: ${JENKINS_ADMIN_PASSWORD:-SmartCity@2026}
+      JENKINS_URL: ${JENKINS_URL:-http://localhost:8080/}
+    volumes:
+      - jenkins_data:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+
 volumes:
   mysql_local_data:
   prometheus_data:
   grafana_data:
+  jenkins_data:

@@ -30,8 +30,9 @@ build/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs & Test Reports
 *.log
+reports/
 
 # Database files
 *.sqlite

@@ -1,0 +1,21 @@
+jenkins:
+  systemMessage: "Smart City AI Platform — Automated CI/CD & Cloud Deployment Server"
+  numExecutors: 2
+  mode: NORMAL
+  securityRealm:
+    local:
+      allowsSignup: false
+      users:
+        - id: "${JENKINS_ADMIN_USER:-admin}"
+          name: "Smart City CI Admin"
+          password: "${JENKINS_ADMIN_PASSWORD:-SmartCity@2026}"
+  authorizationStrategy:
+    loggedInUsersCanDoAnything:
+      allowAnonymousRead: false
+  crumbIssuer:
+    standard:
+      excludeClientIPFromCrumb: false
+
+unclassified:
+  location:
+    url: "${JENKINS_URL:-http://localhost:8080/}"
