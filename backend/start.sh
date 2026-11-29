@@ -3,12 +3,12 @@ set -e
 
 echo "Waiting for database to be ready..."
 python - << 'EOF'
-import os
 import sys
 import time
 from sqlalchemy import create_engine, text
+from app.core.config import settings
 
-db_url = os.getenv("DATABASE_URL")
+db_url = settings.DATABASE_URL
 if not db_url:
     print("DATABASE_URL is not set, skipping wait.")
     sys.exit(0)

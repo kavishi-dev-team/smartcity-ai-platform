@@ -4,6 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 import app.models  # noqa: F401  (registers every model so relationships resolve)
 from app.api.v1.router import api_router
 from app.core.config import settings
+from app.core.metrics import setup_prometheus_metrics
 
 from app.api.v1.endpoints.traffic import router as traffic_router
 from app.api.v1.endpoints.collection_schedules import (
@@ -38,6 +39,9 @@ app = FastAPI(
     description="Backend API for the Smart City Management Platform",
     version="1.0.0",
 )
+
+# Prometheus HTTP RED & Smart City Domain Metrics (/metrics)
+setup_prometheus_metrics(app)
 
 # Energy and Water APIs
 app.include_router(energy.router, prefix="/api/v1")
