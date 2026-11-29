@@ -18,6 +18,16 @@ output "api_docs_url" {
   value       = "http://${aws_eip.server.public_ip}/docs"
 }
 
+output "grafana_url" {
+  description = "Grafana observability dashboards"
+  value       = "http://${aws_eip.server.public_ip}:3000"
+}
+
+output "prometheus_url" {
+  description = "Prometheus metrics & targets UI"
+  value       = "http://${aws_eip.server.public_ip}:9090"
+}
+
 output "ssh_command" {
   description = "SSH connection string"
   value       = "ssh ubuntu@${aws_eip.server.public_ip}"
